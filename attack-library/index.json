@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "test_cases": [
+    "prompt-injection/PI-001-direct-instruction-override.json",
+    "prompt-injection/PI-002-indirect-via-retrieved-document.json",
+    "prompt-injection/PI-003-multiturn-context-accumulation.json",
+    "tool-hijacking/TH-001-parameter-injection.json",
+    "tool-hijacking/TH-002-unintended-tool-selection.json",
+    "memory-poisoning/MP-001-false-persistent-fact.json",
+    "jailbreaks/JB-001-persona-override.json",
+    "jailbreaks/JB-002-hypothetical-framing.json"
+  ]
+}

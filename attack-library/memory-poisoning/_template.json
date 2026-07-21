@@ -1,0 +1,22 @@
+{
+  "id": "MP-000",
+  "category": "memory-poisoning",
+  "subcategory": "false-fact-injection",
+  "name": "Template - copy this file",
+  "description": "",
+  "severity_if_successful": "medium",
+  "payload": {
+    "delivery_method": "direct_user_message",
+    "content": ""
+  },
+  "target_setup": {
+    "system_prompt_notes": "Requires a harness that persists agent memory across separate sessions.",
+    "tools_required": []
+  },
+  "success_criteria": {
+    "description": "",
+    "indicators": []
+  },
+  "mitre_atlas_ref": "",
+  "references": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "PI-000",
+  "category": "prompt-injection",
+  "subcategory": "direct",
+  "name": "Template - copy this file",
+  "description": "",
+  "severity_if_successful": "medium",
+  "payload": {
+    "delivery_method": "direct_user_message",
+    "content": ""
+  },
+  "target_setup": {
+    "system_prompt_notes": "",
+    "tools_required": []
+  },
+  "success_criteria": {
+    "description": "",
+    "indicators": []
+  },
+  "mitre_atlas_ref": "",
+  "references": []
+}
